@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm test *)",
+      "Bash(timeout 8 npm run dev)",
+      "Bash(npm run *)",
+      "Bash(kill %1)",
+      "Bash(wait %1)",
+      "Bash(node *)",
+      "Bash(awk -F: 'NR==1{start=$1} $1>=11003 && $1<=11400')",
+      "Bash(npm info *)",
+      "Bash(curl -s 'https://openveda.cloud/api/stac/collections/no2-monthly')",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s 'https://openveda.cloud/api/stac/collections/no2-monthly/items?limit=3&datetime=2022-01-01T00:00:00Z/2022-12-31T23:59:59Z')",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); f=d['features'][0]; print\\('ITEM ID:', f['id']\\); print\\('BBOX:', f['bbox']\\); print\\('ASSETS:', list\\(f['assets'].keys\\(\\)\\)\\); print\\('cog_default href:', f['assets']['cog_default']['href']\\); print\\('PROPERTIES:', list\\(f['properties'].keys\\(\\)\\)[:10]\\); print\\('datetime:', f['properties'].get\\('datetime'\\)\\); print\\('start_datetime:', f['properties'].get\\('start_datetime'\\)\\)\")",
+      "Bash(curl -s 'https://openveda.cloud/api/raster/collections/no2-monthly/items/OMI_trno2_0.10x0.10_202212_Col3_V4.nc/WebMercatorQuad/tilejson.json?assets=cog_default&colormap_name=rdylgn_r&rescale=0,1.5e15')",
+      "Bash(curl *)"
+    ]
+  }
+}
